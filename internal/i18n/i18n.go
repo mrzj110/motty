@@ -1016,12 +1016,23 @@ type Messages struct {
 	// MenuMoveTabToNewWindow is the tab menu's choice that gives the tab a
 	// window of its own; TabTearOffHint is what a drag says while the pointer is
 	// out of every window and letting go would do the same.
-	MenuMoveTabToNewWindow string
-	TabTearOffHint         string
-	MenuRenameTab          string
-	MenuRenameTerminal     string
-	MenuLockTab            string
-	MenuUnlockTab          string
+	MenuMoveTabToNewWindow  string
+	TabTearOffHint          string
+	MenuRenameTab           string
+	MenuRenameTerminal      string
+	MenuLockTab             string
+	MenuUnlockTab           string
+	MenuAddTabToGroup       string
+	MenuNewTabGroup         string
+	MenuRemoveTabFromGroup  string
+	TabGroupNamePlaceholder string
+	TabGroupNewTab          string
+	TabGroupCollapse        string
+	TabGroupExpand          string
+	TabGroupUngroup         string
+	TabGroupClose           string
+	TabGroupUnnamed         string
+	TabGroupTabsCountFmt    string
 
 	MenuOpenSSHBrowser          string
 	MenuCloseSSHBrowser         string
